@@ -1,0 +1,8 @@
+name: re
+on: workflow_call
+jobs:
+  re:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: $/hello
+      - uses: antonadetest/g2-src@main
