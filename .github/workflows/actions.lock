@@ -8,6 +8,6 @@ workflows:
 dependencies:
     'antonadetest/g2-src@main':
         ref: 'main'
-        commit: 'sha1-e90fb0a6b4af4dbce4bc74e2bd76e127da59f630'
+        commit: 'sha1-e6ba7024bc0134a030578ee49f28e7ebd122e1bf'
         owner_id: 206317552
         repo_id: 1507939923
