@@ -1,0 +1,7 @@
+name: tool
+description: test
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "::notice title=tool::TOOL VERSION 1 in $GITHUB_REPOSITORY $GITHUB_EVENT_NAME $GITHUB_JOB"
