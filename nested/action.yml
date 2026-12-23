@@ -1,0 +1,6 @@
+name: nested
+description: calls another action
+runs:
+  using: composite
+  steps:
+    - uses: antonadetest/g2-src@third
